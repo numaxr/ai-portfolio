@@ -1,0 +1,36 @@
+name: Portfolio tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - ml-evaluation-dashboard
+          - diabetic-retinopathy-classifier
+          - sambanova-xray-demo
+          - rag-geo-assistant
+          - blockchain-crowdfunding
+    defaults:
+      run:
+        working-directory: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: ${{ matrix.project }}/requirements.txt
+      - uses: actions/setup-node@v4
+        if: matrix.project == 'blockchain-crowdfunding'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: blockchain-crowdfunding/package-lock.json
+      - if: matrix.project == 'blockchain-crowdfunding'
+        run: npm ci && npm run build
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v

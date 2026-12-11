@@ -1,0 +1,51 @@
+[
+  {
+    "id": "massimo",
+    "title": "Teatro Massimo",
+    "aliases": ["opera", "theatre", "theater", "teatro", "piazza verdi", "teatro massimo", "opera house"],
+    "summary": "Teatro Massimo is Palermo's opera house on Piazza Verdi. It is a useful landmark at the northern end of the historic stretch of Via Maqueda.",
+    "source": "https://www.comune.palermo.it/vivere-il-comune/luoghi/teatro-massimo-vittorio-emanuele-2/"
+  },
+  {
+    "id": "normanni",
+    "title": "Palazzo dei Normanni",
+    "aliases": ["royal palace", "norman palace", "palazzo reale", "norman", "mosaics", "cappella palatina", "palatine chapel", "parliament"],
+    "summary": "Palazzo dei Normanni, also called the Royal Palace, stands at Piazza del Parlamento. The building houses the Sicilian regional assembly and contains the Cappella Palatina and its mosaics.",
+    "source": "https://www.comune.palermo.it/vivere-il-comune/luoghi/palazzo-reale-o-dei-normanni/"
+  },
+  {
+    "id": "ballaro",
+    "title": "Ballarò Market",
+    "aliases": ["ballaro", "market", "street food", "mercato", "produce", "albergheria"],
+    "summary": "Ballarò is a historic street market in the Albergheria district. Its stalls extend roughly from the Casa Professa area toward Corso Tukory.",
+    "source": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?det=24&id=279&tp=68"
+  },
+  {
+    "id": "botanical",
+    "title": "Orto Botanico",
+    "aliases": ["botanical garden", "plants", "greenhouse", "gardens", "orto botanico", "lincoln", "garden"],
+    "summary": "The University of Palermo's botanical garden is on Via Lincoln near Villa Giulia. It offers an outdoor visit focused on living plant collections rather than monuments.",
+    "source": "https://musei.unipa.it/it/musei/orto-botanico"
+  },
+  {
+    "id": "quattro",
+    "title": "Quattro Canti",
+    "aliases": ["quattro canti", "four corners", "historic crossroads", "piazza vigliena", "via maqueda", "corso vittorio emanuele"],
+    "summary": "Quattro Canti is the historic crossroads of Via Maqueda and Corso Vittorio Emanuele, also called Piazza Vigliena. It makes a useful orientation point in the old city.",
+    "source": "https://turismo.comune.palermo.it/palermo-welcome-tour-citta-servizi-dettaglio.php?tp=212"
+  },
+  {
+    "id": "cathedral",
+    "title": "Palermo Cathedral",
+    "aliases": ["cathedral", "cattedrale", "duomo", "church", "royal tombs", "norman"],
+    "summary": "Palermo Cathedral is on Corso Vittorio Emanuele. The cathedral is part of the Arab-Norman heritage itinerary, and the complex includes royal tombs.",
+    "source": "https://turismo.comune.palermo.it/palermo-welcome-tour-citta-servizi-dettaglio.php?tp=172"
+  },
+  {
+    "id": "cala",
+    "title": "La Cala",
+    "aliases": ["la cala", "harbor", "harbour", "port", "waterfront", "marina", "porto"],
+    "summary": "La Cala is Palermo's old harbor. It is near the historic center and is distinct from the passenger terminals serving larger ships.",
+    "source": "https://turismo.comune.palermo.it/palermo-welcome-tour-citta-servizi.php?tp=236"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "blockchain-crowdfunding",
+  "version": "1.0.0",
+  "description": "Local Ethereum crowdfunding and synthetic campaign-risk demo",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "build": "node scripts/compile.cjs"
+  },
+  "type": "commonjs",
+  "private": true,
+  "devDependencies": {
+    "solc": "0.8.30"
+  }
+}

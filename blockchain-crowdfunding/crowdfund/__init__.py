@@ -1,0 +1,1 @@
+"""Local crowdfunding portfolio project."""
